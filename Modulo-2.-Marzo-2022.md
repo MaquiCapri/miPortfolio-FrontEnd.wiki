@@ -7,4 +7,6 @@
 ### # ### Hice un curso paralelo de Html y Css con Soy Dalto.
 ### # ### Usé esta tabla de colores para Css:
 
+![](https://github.com/MaquiCapri/miPortfolio-FrontEnd/blob/main/wiki-imagenes/README.md)
+
 
