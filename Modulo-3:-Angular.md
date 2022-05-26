@@ -7,4 +7,5 @@
 ### # También volví a ver Github. Hice curso de Github con Píldoras Informáticas. 
 
 ### # Encontré esta página muy buena para los logos:
+Encontré como hacer los circulos progresivos!!!
 
