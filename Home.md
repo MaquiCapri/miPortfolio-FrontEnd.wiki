@@ -9,7 +9,7 @@
 
 ### # ### ### Teniendo en cuenta que empecé de 0.   Sin conocimientos en programación.
 ### Gestión de tiempo: alrededor de 3 horas diarias.
-Estuve vinedo varios videos de portfolios o gente que reacciona a portfolios.
+Estuve viendo varios videos de portfolios o youtubers que reacciona a portfolios.
 Primero en una hoja hice la idea global y después aprendí a usar Figma e hice la maqueta. 
 
 ### ### Esta es la maqueta que hice en figma para el portfolio:
