@@ -6,6 +6,7 @@
 
 ### # ### Hice un curso paralelo de Html y Css con Soy Dalto.
 ### # ### Usé esta tabla de colores para Css:
+![maquifoto](https://user-images.githubusercontent.com/99542743/170553027-691ec5ea-d833-4a17-b8c6-9d9e62823387.png)
 
 
 ![](https://github.com/MaquiCapri/miPortfolio-FrontEnd/blob/main/wiki-imagenes/README.md)
