@@ -9,6 +9,11 @@
 ### # Encontré esta página muy buena para los logos:
 Encontré como hacer los circulos progresivos!!!
 
+### En resumen... yo estudiando angular
+
+
+![angularmaqui](https://user-images.githubusercontent.com/99542743/170558007-4e457ed4-91b1-4fb4-8cdd-148882c6879e.png)
+
 
 
 
