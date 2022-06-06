@@ -3,7 +3,7 @@
 
 ## Ejercicio de Base de Datos
 ## Diagrama DER:
-![curso4](https://user-images.githubusercontent.com/99542743/172072963-ad27a64d-69db-4fff-946d-2e6668287d05.png)
+![curso6](https://user-images.githubusercontent.com/99542743/172151267-a0492617-8f28-4919-baff-d689e8deb152.png)
 ## Normalizacion de la tabla:
 ![curso2](https://user-images.githubusercontent.com/99542743/172072622-7b355f1b-a346-4b9f-b00b-585d32d5f339.png)
 
