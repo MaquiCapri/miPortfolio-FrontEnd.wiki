@@ -9,3 +9,5 @@
 
 ## Diagrama Diseño Logico
 ![curso3](https://user-images.githubusercontent.com/99542743/172072821-141a865e-0bcc-4724-ae82-81f98e8e023b.png)
+## crucigrama
+![crucigrama](https://user-images.githubusercontent.com/99542743/172171155-c16ed602-af78-423a-9715-7d3fe2b0f1fb.png)
