@@ -15,3 +15,4 @@ Primero en una hoja hice la idea global y después aprendí a usar Figma e hice 
 ### ### Esta es la maqueta que hice en figma para el portfolio:
 
 ![](https://github.com/MaquiCapri/miPortfolio-FrontEnd/blob/main/wiki-imagenes/figmaWiki1.png)
+![curriculumpaint](https://user-images.githubusercontent.com/99542743/172164267-ee8e412c-789a-4926-b345-cdbda80a8b78.png)
