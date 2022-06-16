@@ -12,4 +12,7 @@
 ## crucigrama
 ![crucigrama](https://user-images.githubusercontent.com/99542743/172171155-c16ed602-af78-423a-9715-7d3fe2b0f1fb.png)
 # 
+## diagramas portfolio
+![diagramaPortfolio](https://user-images.githubusercontent.com/99542743/174145341-0e7f7a9b-75de-462f-8021-1c6fbc1e415a.png)
 ![mysqlportfolio](https://user-images.githubusercontent.com/99542743/174145067-274d2635-9907-44d7-9c1d-33a5d4d1ede9.png)
+# 
